@@ -1,0 +1,54 @@
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8"/>
+<title>Error 500 java.lang.NullPointerException: Cannot invoke &quot;org.dynmap.utils.BufferInputStream.length()&quot; because &quot;bis&quot; is null</title>
+</head>
+<body><h2>HTTP ERROR 500 java.lang.NullPointerException: Cannot invoke &quot;org.dynmap.utils.BufferInputStream.length()&quot; because &quot;bis&quot; is null</h2>
+<table>
+<tr><th>URI:</th><td>/tiles/_markers_/1.png</td></tr>
+<tr><th>STATUS:</th><td>500</td></tr>
+<tr><th>MESSAGE:</th><td>java.lang.NullPointerException: Cannot invoke &quot;org.dynmap.utils.BufferInputStream.length()&quot; because &quot;bis&quot; is null</td></tr>
+<tr><th>SERVLET:</th><td>-</td></tr>
+<tr><th>CAUSED BY:</th><td>java.lang.NullPointerException: Cannot invoke &quot;org.dynmap.utils.BufferInputStream.length()&quot; because &quot;bis&quot; is null</td></tr>
+</table>
+<h3>Caused by:</h3><pre>java.lang.NullPointerException: Cannot invoke &quot;org.dynmap.utils.BufferInputStream.length()&quot; because &quot;bis&quot; is null
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.servlet.MapStorageResourceHandler.handleMarkers(MapStorageResourceHandler.java:172)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.servlet.MapStorageResourceHandler.handle(MapStorageResourceHandler.java:68)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.HandlerRouter.handle(HandlerRouter.java:59)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.FilterHandler$1.doFilter(FilterHandler.java:64)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.CustomHeaderFilter.doFilter(CustomHeaderFilter.java:32)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.FilterHandler$1.doFilter(FilterHandler.java:62)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.FileNameFilter.doFilter(FileNameFilter.java:27)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.FilterHandler$1.doFilter(FilterHandler.java:62)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.BanIPFilter.doFilter(BanIPFilter.java:35)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.FilterHandler$1.doFilter(FilterHandler.java:62)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.web.FilterHandler.handle(FilterHandler.java:68)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.ScopedHandler.nextHandle(ScopedHandler.java:235)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.ContextHandler.doHandle(ContextHandler.java:1297)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.ScopedHandler.nextScope(ScopedHandler.java:190)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.ContextHandler.doScope(ContextHandler.java:1212)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.ScopedHandler.handle(ScopedHandler.java:141)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.HandlerList.handle(HandlerList.java:59)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.handler.HandlerWrapper.handle(HandlerWrapper.java:127)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.Server.handle(Server.java:500)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.HttpChannel.lambda$handle$1(HttpChannel.java:383)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.HttpChannel.dispatch(HttpChannel.java:547)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.HttpChannel.handle(HttpChannel.java:375)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.server.HttpConnection.onFillable(HttpConnection.java:270)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.io.AbstractConnection$ReadCallback.succeeded(AbstractConnection.java:311)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.io.FillInterest.fillable(FillInterest.java:103)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.io.ChannelEndPoint$2.run(ChannelEndPoint.java:117)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.util.thread.strategy.EatWhatYouKill.runTask(EatWhatYouKill.java:336)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.util.thread.strategy.EatWhatYouKill.doProduce(EatWhatYouKill.java:313)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.util.thread.strategy.EatWhatYouKill.tryProduce(EatWhatYouKill.java:171)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.util.thread.strategy.EatWhatYouKill.run(EatWhatYouKill.java:129)
+	at Dynmap-3.9-SNAPSHOT-26.1-2_spigot.jar//org.dynmap.jetty.util.thread.ReservedThreadExecutor$ReservedThread.run(ReservedThreadExecutor.java:388)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre>
+<hr><a href="http://eclipse.org/jetty">Powered by Jetty:// 9.4.26.v20200117</a><hr/>
+
+</body>
+</html>

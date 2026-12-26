@@ -1,0 +1,944 @@
+[
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/500_-500/zzzzz_16000_-16000.jpg",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/world/flat/500_-500/zzzzz_16000_-16000.jpg",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "143",
+    "bytes": 143,
+    "sha256": "5e5f8f1c8362ada97679002d55e8b80959f6a33e4930176e101b978d183a522c",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "143",
+      "etag": "\"305419896\"",
+      "cache-control": "public, max-age=86400",
+      "date": "Mon, 07 Dec 2026 10:19:07 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "public, max-age=86400",
+      "connection": "keep-alive",
+      "content-length": "143",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:07 GMT",
+      "etag": "\"305419896\"",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\tiles\\missing\\far_50000.jpg",
+    "ms": 275,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/312_312/9999_9999.jpg",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/world/flat/312_312/9999_9999.jpg",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "143",
+    "bytes": 143,
+    "sha256": "5e5f8f1c8362ada97679002d55e8b80959f6a33e4930176e101b978d183a522c",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "143",
+      "etag": "\"305419896\"",
+      "cache-control": "public, max-age=86400",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "public, max-age=86400",
+      "connection": "keep-alive",
+      "content-length": "143",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "etag": "\"305419896\"",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\tiles\\missing\\far_native.jpg",
+    "ms": 1126,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-339.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-339.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/jpeg",
+    "contentLength": "3598",
+    "bytes": 3598,
+    "sha256": "e46e45c928d8ad9bd6cc79d461b083de600086345ba854f84e03a7a9793dbbf0",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "3598",
+      "etag": "\"1398150911\"",
+      "last-modified": "Tue, 25 Aug 2026 07:47:23 GMT",
+      "cache-control": "max-age=0,must-revalidate",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "max-age=0,must-revalidate",
+      "connection": "keep-alive",
+      "content-length": "3598",
+      "content-type": "image/jpeg",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "etag": "\"1398150911\"",
+      "last-modified": "Tue, 25 Aug 2026 07:47:23 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\tiles\\missing\\ext_png.png",
+    "ms": 73,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/world/t/0_0/0_0.jpg",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/world/t/0_0/0_0.jpg",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/jpeg",
+    "contentLength": "4010",
+    "bytes": 4010,
+    "sha256": "102541a50dc64dc255fbe41858d16d36d59a4ec0605cdaa99b5aaeef98ee0554",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "4010",
+      "etag": "\"697342547\"",
+      "last-modified": "Sun, 06 Dec 2026 16:51:28 GMT",
+      "cache-control": "public, max-age=86400",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "public, max-age=86400",
+      "connection": "keep-alive",
+      "content-length": "4010",
+      "content-type": "image/jpeg",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "etag": "\"697342547\"",
+      "last-modified": "Sun, 06 Dec 2026 16:51:28 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\tiles\\surface-sample.jpg",
+    "ms": 66,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/world/t/0_0/z_0_0.jpg",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/world/t/0_0/z_0_0.jpg",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/jpeg",
+    "contentLength": "2498",
+    "bytes": 2498,
+    "sha256": "607aec42fd82dda33db7a3eed7be2411ef91549ec192129d7a49bcae85a034f6",
+    "headers": {
+      "content-type": "image/jpeg",
+      "content-length": "2498",
+      "etag": "\"697342547\"",
+      "last-modified": "Sun, 06 Dec 2026 16:51:28 GMT",
+      "cache-control": "public, max-age=86400",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "public, max-age=86400",
+      "connection": "keep-alive",
+      "content-length": "2498",
+      "content-type": "image/jpeg",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "etag": "\"697342547\"",
+      "last-modified": "Sun, 06 Dec 2026 16:51:28 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\tiles\\surface-sample-z1.jpg",
+    "ms": 70,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N1.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/N1.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "1164",
+    "bytes": 1164,
+    "sha256": "412d3e6a7a12308712658bf95c56c6eb39fa8d2668f63b86dcd8ac571343ec26",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "1164",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "1164",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:08 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\N1.png",
+    "ms": 167,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N2.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/N2.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "1564",
+    "bytes": 1564,
+    "sha256": "21a12db15863a09aceb0353219376a940598dd2050570fcf44deeef8bb63dab9",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "1564",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "1564",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\N2.png",
+    "ms": 74,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N3.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/N3.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "1735",
+    "bytes": 1735,
+    "sha256": "d6140ceee2146e9aee4b1d543daf81ff50a66c27f39a8fe264d66156fa319789",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "1735",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "1735",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\N3.png",
+    "ms": 68,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N4.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/N4.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "2236",
+    "bytes": 2236,
+    "sha256": "41bda7a3430d5ee15cfc47b707ef7fa1649a4631b59d766fa694b482d6dd0f08",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "2236",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "2236",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\N4.png",
+    "ms": 70,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/orangeflag.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/orangeflag.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "709",
+    "bytes": 709,
+    "sha256": "18195bcda4ce0c2d654701ab8b291d7b10bd9a031a529747c7edc63d99cc1bbd",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "709",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "709",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\orangeflag.png",
+    "ms": 405,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/pin.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/pin.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "521",
+    "bytes": 521,
+    "sha256": "446847ab005f76881d4f42681b686b2761e46106c7cbdaabf6121e1c068ad0e6",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "521",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "521",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\pin.png",
+    "ms": 65,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/world.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/world.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "910",
+    "bytes": 910,
+    "sha256": "9ba0f3194ece59bcadf75789f785db020ba4977f9a622b8770286b2a929e993f",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "910",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "910",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\world.png",
+    "ms": 68,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/default.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/default.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "781",
+    "bytes": 781,
+    "sha256": "6765e567649c42f05685f343d47f89098f48328226ea2810c197ff63ccab2930",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "781",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "781",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\default.png",
+    "ms": 69,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/bricks.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/bricks.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "959",
+    "bytes": 959,
+    "sha256": "d41221bc059803a30e6c8f34dbf33cfe7247a7b38ff4531b7b97f0718b81a5cb",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "959",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "959",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:09 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\bricks.png",
+    "ms": 73,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/SAS_110px.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/SAS_110px.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "4048",
+    "bytes": 4048,
+    "sha256": "4b08b22ba19c042912488015173051bbf428158be0107d8b0f683c2496ee77a1",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "4048",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "4048",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\SAS_110px.png",
+    "ms": 68,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/SA3_40px.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/SA3_40px.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "1004",
+    "bytes": 1004,
+    "sha256": "5bdf893f7b7524e05fa92b78f4dbd9dc35e1f2059c7bd8de970148991b948299",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "1004",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "1004",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\SA3_40px.png",
+    "ms": 62,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/TR100px.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/TR100px.png",
+    "status": 500,
+    "statusText": "Server Error",
+    "contentType": "text/html;charset=iso-8859-1",
+    "contentLength": "5208",
+    "bytes": 5208,
+    "sha256": "7703a2999d048b205b5a281b2a6ce92c93da67618da4ad3b68216f809c86d169",
+    "headers": {
+      "content-type": "text/html;charset=iso-8859-1",
+      "content-length": "5208",
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "connection": "keep-alive",
+      "content-length": "5208",
+      "content-type": "text/html;charset=iso-8859-1",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\TR100px.png",
+    "ms": 70,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/TR100px.png.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/TR100px.png.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "3278",
+    "bytes": 3278,
+    "sha256": "6cd28df2b70f86a8379fcecf5d37ea1d008406f5fca2543a8a5d26bf19a7996c",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "3278",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "3278",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\TR100px.png.png",
+    "ms": 126,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/codusk.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/codusk.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "1043",
+    "bytes": 1043,
+    "sha256": "d9285b44287c91823b55dfb2866cb601136b825a7ae86019dbe85e569b8455de",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "1043",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "1043",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\codusk.png",
+    "ms": 72,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/go.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/go.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "839",
+    "bytes": 839,
+    "sha256": "7153ab6e38f5c36be9f3bcc71680e93c5d4905246a9648aab1804284cdfa900c",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "839",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "839",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\go.png",
+    "ms": 63,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/temple.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/temple.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "627",
+    "bytes": 627,
+    "sha256": "cca1881b154bcdf804293b95a539a0b86539292f3c7caf210bf205e884e669b3",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "627",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "627",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\zth\\temple.png",
+    "ms": 68,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/redflag.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/redflag.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "737",
+    "bytes": 737,
+    "sha256": "16a3ed66fdd76ccdd970507e81817b6ff75c403925910018c29340559f32af0b",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "737",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "737",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\houtu\\redflag.png",
+    "ms": 79,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/1.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/1.png",
+    "status": 500,
+    "statusText": "Server Error",
+    "contentType": "text/html;charset=iso-8859-1",
+    "contentLength": "5202",
+    "bytes": 5202,
+    "sha256": "93b03e8cd3c45b726b8c18af0727637a44443db5482acfb74b3369a5e0fe640d",
+    "headers": {
+      "content-type": "text/html;charset=iso-8859-1",
+      "content-length": "5202",
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "connection": "keep-alive",
+      "content-length": "5202",
+      "content-type": "text/html;charset=iso-8859-1",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\eden\\1.png",
+    "ms": 71,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/NarakuPortal1.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/NarakuPortal1.png",
+    "status": 500,
+    "statusText": "Server Error",
+    "contentType": "text/html;charset=iso-8859-1",
+    "contentLength": "5214",
+    "bytes": 5214,
+    "sha256": "2102a303fe1158389a0320fa8b25fb4b6cd3e619c1d6acff28eb63c8c08852f6",
+    "headers": {
+      "content-type": "text/html;charset=iso-8859-1",
+      "content-length": "5214",
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "connection": "keep-alive",
+      "content-length": "5214",
+      "content-type": "text/html;charset=iso-8859-1",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\naraku\\NarakuPortal1.png",
+    "ms": 64,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_houtu/tiles/_markers_/N1.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_houtu/tiles/_markers_/N1.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "1164",
+    "bytes": 1164,
+    "sha256": "412d3e6a7a12308712658bf95c56c6eb39fa8d2668f63b86dcd8ac571343ec26",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "1164",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "1164",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\houtu\\N1.png",
+    "ms": 85,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_eden/tiles/_markers_/1.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_eden/tiles/_markers_/1.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "450",
+    "bytes": 450,
+    "sha256": "9d03a45fe5e01eb24d03f759ee4c43c743816b2f914c6028ea52c54af2cbec42",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "450",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "450",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\eden\\1-houtu-check.png",
+    "ms": 68,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_naraku/tiles/_markers_/NarakuPortal1.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_naraku/tiles/_markers_/NarakuPortal1.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "151599",
+    "bytes": 151599,
+    "sha256": "8024bb97918d771a180259abdab2789df169f7ae49c07a47a85838b86b28cd2a",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "151599",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "151599",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:19:10 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\naraku\\NarakuPortal1-houtu-check.png",
+    "ms": 218,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/does-not-exist-icon.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/does-not-exist-icon.png",
+    "status": 500,
+    "statusText": "Server Error",
+    "contentType": "text/html;charset=iso-8859-1",
+    "contentLength": "5220",
+    "bytes": 5220,
+    "sha256": "8ba7789c0c097fa0a54f7e1edff853bc09074d5aec7682fe499954c5eaeba9b7",
+    "headers": {
+      "content-type": "text/html;charset=iso-8859-1",
+      "content-length": "5220",
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "cache-control": "must-revalidate,no-cache,no-store",
+      "connection": "keep-alive",
+      "content-length": "5220",
+      "content-type": "text/html;charset=iso-8859-1",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\icons\\missing-icon.png",
+    "ms": 63,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/json",
+    "contentLength": null,
+    "bytes": 74540,
+    "sha256": "f052ba7905cd42c0c2291e864568abcbdddad81d5f996c7453eaafe799c1cb62",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\markers\\zth-marker_world.json",
+    "ms": 100,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_naraku/tiles/_markers_/marker_world.json",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_naraku/tiles/_markers_/marker_world.json",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/json",
+    "contentLength": null,
+    "bytes": 3119,
+    "sha256": "149c2da23b1d21130a4c77ef856174cf268ab598911821eda444173c34312656",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\markers\\naraku-marker_world.json",
+    "ms": 79,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_houtu/tiles/_markers_/marker_world.json",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_houtu/tiles/_markers_/marker_world.json",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/json",
+    "contentLength": null,
+    "bytes": 10389,
+    "sha256": "a9b5358ae53436e14e2343507ba619c63fbb82273e23a321961d2c3a98c1f54c",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\markers\\houtu-marker_world.json",
+    "ms": 75,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_eden/tiles/_markers_/marker_world.json",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_eden/tiles/_markers_/marker_world.json",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/json",
+    "contentLength": null,
+    "bytes": 4091,
+    "sha256": "85b43e53b5f75743d1560b8dea00a5dbac17b80f03cd7deb0e5cea1c95743218",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:19:11 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\markers\\eden-marker_world.json",
+    "ms": 72,
+    "error": null
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "url": "https://satellite.ria.red/map/js/hdmap.js", "out": "dynmap/hdmap.js", "noSave": false },
+  { "url": "https://satellite.ria.red/map/js/map.js", "out": "dynmap/map.js" },
+  { "url": "https://satellite.ria.red/map/js/dynmap.js", "out": "dynmap/dynmap.js" },
+  { "url": "https://satellite.ria.red/map/standalone/config.js", "out": "dynmap/standalone-config.js" },
+  { "url": "https://satellite.ria.red/map/_zth/up/world/world/0", "out": "world/zth-world-0.json" }
+]

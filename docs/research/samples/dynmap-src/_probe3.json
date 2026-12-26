@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/webbukkit/dynmap/master/DynmapCore/src/main/resources/extracted/web/js/map.js",
+    "method": "GET",
+    "finalUrl": null,
+    "status": null,
+    "statusText": null,
+    "contentType": null,
+    "contentLength": null,
+    "bytes": null,
+    "sha256": null,
+    "headers": {},
+    "allHeaders": {},
+    "savedTo": null,
+    "ms": 354,
+    "error": "fetch failed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/webbukkit/dynmap/master/DynmapCore/src/main/resources/extracted/web/js/markers.js",
+    "method": "GET",
+    "finalUrl": null,
+    "status": null,
+    "statusText": null,
+    "contentType": null,
+    "contentLength": null,
+    "bytes": null,
+    "sha256": null,
+    "headers": {},
+    "allHeaders": {},
+    "savedTo": null,
+    "ms": 291,
+    "error": "fetch failed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/webbukkit/dynmap/master/DynmapCore/src/main/resources/extracted/web/js/dynmaputils.js",
+    "method": "GET",
+    "finalUrl": null,
+    "status": null,
+    "statusText": null,
+    "contentType": null,
+    "contentLength": null,
+    "bytes": null,
+    "sha256": null,
+    "headers": {},
+    "allHeaders": {},
+    "savedTo": null,
+    "ms": 292,
+    "error": "fetch failed"
+  }
+]

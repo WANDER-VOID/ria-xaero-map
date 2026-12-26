@@ -1,0 +1,46 @@
+{
+	"schemaVersion": 1,
+	"id": "ria-xaero-map",
+	"version": "${version}",
+	"name": "RIA Xaero Map",
+	"description": "Xaero地图模组的RIA服务器特供附属，提供了许多在RIA中实用的地图扩展功能.",
+	"authors": [
+		"WANDER_VOID"
+	],
+	"contact": {
+		"homepage": "https://wiki.ria.red/",
+		"sources": "https://github.com/"
+	},
+	"license": "MIT",
+	"icon": "assets/ria-xaero-map/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"wander.riamap.RIAXaeroMap"
+		],
+		"client": [
+			"wander.riamap.client.RiaMapClient"
+		],
+		"diorama": [
+			"wander.riamap.client.diorama.RiaDioramaAddon"
+		]
+	},
+	"mixins": [
+		"ria-xaero-map.mixins.json",
+		{
+			"config": "ria-xaero-map.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=${fabric_loader_min}",
+		"minecraft": "~${minecraft_version}",
+		"java": ">=25",
+		"fabric-api": "*",
+		"xaeroworldmap": ">=1.47.0",
+		"xaerominimap": ">=26.6.0"
+	},
+	"suggests": {
+		"diorama": "*"
+	}
+}

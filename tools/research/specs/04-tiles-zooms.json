@@ -1,0 +1,58 @@
+[
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/z_248_-338.jpg",
+  "out": "tiles/zth-flat-a1/fml_248_-338.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/zz_248_-336.jpg",
+  "out": "tiles/zth-flat-a2/fml_248_-336.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/zzz_248_-336.jpg",
+  "out": "tiles/zth-flat-a3/fml_248_-336.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/zzzz_240_-336.jpg",
+  "out": "tiles/zth-flat-a4/fml_240_-336.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-10/zzzzz_224_-320.jpg",
+  "out": "tiles/zth-flat-a5/fml_224_-320.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-21_48.jpg",
+  "out": "tiles/zth-flat-a0/center_-21_48.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/z_-22_48.jpg",
+  "out": "tiles/zth-flat-a1/center_-22_48.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/zz_-24_48.jpg",
+  "out": "tiles/zth-flat-a2/center_-24_48.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/zzz_-24_48.jpg",
+  "out": "tiles/zth-flat-a3/center_-24_48.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/zzzz_-32_48.jpg",
+  "out": "tiles/zth-flat-a4/center_-32_48.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_2/zzzzz_-32_64.jpg",
+  "out": "tiles/zth-flat-a5/center_-32_64.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/0_-1/0_-1.jpg",
+  "out": "tiles/zth-flat-a0/origin_0_-1.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/0_0/zz_0_0.jpg",
+  "out": "tiles/zth-flat-a2/origin_0_0.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/0_0/zzzzz_0_0.jpg",
+  "out": "tiles/zth-flat-a5/origin_0_0.jpg"
+ }
+]

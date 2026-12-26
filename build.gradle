@@ -1,0 +1,103 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+	id 'maven-publish'
+}
+
+version = project.version
+group = project.group
+
+base {
+	archivesName = "ria-xaero-map-${project.minecraft_version}"
+}
+
+repositories {
+	mavenCentral()
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"ria-xaero-map" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
+dependencies {
+	// To change the versions see the gradle.properties file
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+	// Fabric API. This is technically optional, but you probably want it anyway.
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+	compileOnly "io.github.llamalad7:mixinextras-fabric:0.5.5"
+
+	// Xaero's mods are compile-time + dev-runtime only. They are never bundled.
+	compileOnly files("libs/${project.xaero_world_map_jar}")
+	compileOnly files("libs/diorama-api-1.0.0-alpha.2.jar")
+	compileOnly files("libs/${project.xaero_minimap_jar}")
+	compileOnly files("libs/${project.xaerolib_jar}")
+	localRuntime files("libs/${project.xaero_world_map_jar}")
+	localRuntime files("libs/${project.xaero_minimap_jar}")
+
+	// Small, battle-tested HTML parser for the RIA wiki infobox/card extraction.
+	implementation include('org.jsoup:jsoup:1.18.3')
+
+	testImplementation platform('org.junit:junit-bom:5.11.4')
+	testImplementation 'org.junit.jupiter:junit-jupiter'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+processResources {
+	def resourceProperties = [
+		version          : project.version,
+		minecraft_version: project.minecraft_version,
+		loader_version   : project.loader_version,
+		fabric_loader_min: project.fabric_loader_min,
+		fabric_version   : project.fabric_api_version
+	]
+	inputs.properties resourceProperties
+
+	filesMatching("fabric.mod.json") {
+		expand resourceProperties
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.encoding = 'UTF-8'
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+test {
+	useJUnitPlatform()
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName"}
+	}
+}
+
+// configure the maven publication
+publishing {
+	publications {
+		create("mavenJava", MavenPublication) {
+			from components.java
+		}
+	}
+
+	repositories {
+	}
+}

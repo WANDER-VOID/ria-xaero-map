@@ -1,0 +1,36 @@
+{"sets": {"chunky.markerset": {"hide": false,"circles": {}
+,"areas": {}
+,"label": "World Border","markers": {}
+,"lines": {}
+,"layerprio": 0}
+,"markers": {"hide": false,"circles": {}
+,"areas": {"_worldborder_world": {"fillcolor": "#000000","ytop": 64.00,"color": "#FF0000","markup": false,"x": [-7499.50,7500.50,7500.50,-7499.50]
+,"weight": 3,"z": [-7499.50,-7499.50,7500.50,7500.50]
+,"ybottom": 64.00,"label": "\u8FB9\u754C","opacity": 0.80,"fillopacity": 0.00}
+}
+,"label": "Markers","markers": {"_spawn_world": {"markup": false,"x": 673.00,"icon": "world","y": 69.00,"dim": "16x16","z": -56.00,"label": "\u51FA\u751F\u70B9"}
+}
+,"lines": {}
+,"layerprio": 0,"showlabels": true}
+,"\u4F20\u9001\u95E8\u5217\u8868": {"hide": false,"circles": {}
+,"areas": {}
+,"label": "\u4F20\u9001\u95E8\u5217\u8868","markers": {"marker_5": {"markup": false,"x": 1588.00,"icon": "NarakuPortal2","y": 73.00,"dim": "32x32","z": 2072.00,"label": "\u6B63\u5357\u4F20\u9001\u70B9"}
+,"marker_6": {"markup": false,"x": -4696.00,"icon": "NarakuPortal3","y": 67.00,"dim": "32x32","z": 1341.00,"label": "\u897F\u5357\u4F20\u9001\u70B9"}
+,"marker_7": {"markup": false,"x": -4627.00,"icon": "NarakuPortal3","y": 68.00,"dim": "32x32","z": -2017.00,"label": "\u897F\u5317\u4F20\u9001\u70B9"}
+,"marker_8": {"markup": false,"x": -2735.00,"icon": "NarakuPortal3","y": 69.00,"dim": "32x32","z": -4175.00,"label": "\u5317\u897F\u4F20\u9001\u70B9"}
+,"marker_9": {"markup": false,"x": 1468.00,"icon": "NarakuPortal3","y": 85.00,"dim": "32x32","z": -5184.00,"label": "\u5317\u4E1C\u4F20\u9001\u70B9"}
+,"marker_12": {"markup": false,"x": 2272.00,"icon": "NarakuPortal3","y": 88.00,"dim": "32x32","z": 5005.00,"label": "\u5357\u4E1C\u4F20\u9001\u70B9"}
+,"marker_13": {"markup": false,"x": -1058.00,"icon": "NarakuPortal3","y": 71.00,"dim": "32x32","z": 4724.00,"label": "\u5357\u897F\u4F20\u9001\u70B9"}
+,"marker_10": {"markup": false,"x": 3832.00,"icon": "NarakuPortal3","y": 74.00,"dim": "32x32","z": -3021.00,"label": "\u4E1C\u5317\u4F20\u9001\u70B9"}
+,"marker_11": {"markup": false,"x": 5788.00,"icon": "NarakuPortal3","y": 73.00,"dim": "32x32","z": 1637.00,"label": "\u4E1C\u5357\u4F20\u9001\u70B9"}
+,"marker_1": {"markup": false,"x": 634.00,"icon": "NarakuPortal1","y": 72.00,"dim": "32x32","z": -10.00,"label": "\u4E3B\u5C9B\u4F20\u9001\u70B9"}
+,"marker_2": {"markup": false,"x": -1718.00,"icon": "NarakuPortal2","y": 73.00,"dim": "32x32","z": -277.00,"label": "\u6B63\u897F\u4F20\u9001\u70B9"}
+,"marker_3": {"markup": false,"x": 3832.00,"icon": "NarakuPortal2","y": 89.00,"dim": "32x32","z": -81.00,"label": "\u6B63\u4E1C\u4F20\u9001\u70B9"}
+,"marker_4": {"markup": false,"x": 675.00,"icon": "NarakuPortal2","y": 81.00,"dim": "32x32","z": -1396.00,"label": "\u6B63\u5317\u4F20\u9001\u70B9"}
+,"marker_14": {"markup": false,"x": 5788.00,"icon": "NarakuPortal3","y": 73.00,"dim": "32x32","z": 1638.00,"label": "\u4E1C\u5357\u4F20\u9001\u70B9"}
+,"marker_15": {"markup": false,"x": 1468.00,"icon": "NarakuPortal3","y": 85.00,"dim": "32x32","z": -5184.00,"label": "\u5317\u4E1C\u4F20\u9001\u70B9"}
+}
+,"lines": {}
+,"layerprio": 0}
+}
+,"timestamp": 1796638348202}

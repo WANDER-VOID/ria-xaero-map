@@ -1,0 +1,6 @@
+[
+  { "url": "https://satellite.ria.red/map/_zth/up/configuration",    "out": "config/zth-configuration.json" },
+  { "url": "https://satellite.ria.red/map/_naraku/up/configuration", "out": "config/naraku-configuration.json" },
+  { "url": "https://satellite.ria.red/map/_houtu/up/configuration",  "out": "config/houtu-configuration.json" },
+  { "url": "https://satellite.ria.red/map/_eden/up/configuration",   "out": "config/eden-configuration.json" }
+]

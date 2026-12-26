@@ -1,0 +1,241 @@
+[
+  {
+    "url": "https://satellite.ria.red/map/_zth/js/map.js",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/js/map.js",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/javascript",
+    "contentLength": null,
+    "bytes": 31390,
+    "sha256": "4729e3a172815e4d72ea1bf92d8ef66087de66c74d425a005a123d41f07a2908",
+    "headers": {
+      "content-type": "application/javascript",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "date": "Mon, 07 Dec 2026 10:24:17 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/javascript",
+      "date": "Mon, 07 Dec 2026 10:24:17 GMT",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\dynmap-src\\ria-map.js",
+    "ms": 4509,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/js/hdmap.js",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/js/hdmap.js",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/javascript",
+    "contentLength": null,
+    "bytes": 1907,
+    "sha256": "6445b181e6124de354ad9b4143ad446c09f4b8ef91344de995b358965eb279ef",
+    "headers": {
+      "content-type": "application/javascript",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "date": "Mon, 07 Dec 2026 10:24:17 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/javascript",
+      "date": "Mon, 07 Dec 2026 10:24:17 GMT",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\dynmap-src\\ria-hdmap.js",
+    "ms": 61,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/images/blank.png",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/images/blank.png",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "image/png",
+    "contentLength": "167",
+    "bytes": 167,
+    "sha256": "afdb4d992bf58221c8e2d0d1b92d32d77b9332210aee62f3bd74102627bd0d0c",
+    "headers": {
+      "content-type": "image/png",
+      "content-length": "167",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "date": "Mon, 07 Dec 2026 10:24:17 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "accept-ranges": "bytes",
+      "connection": "keep-alive",
+      "content-length": "167",
+      "content-type": "image/png",
+      "date": "Mon, 07 Dec 2026 10:24:17 GMT",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\dynmap-src\\ria-blank.png",
+    "ms": 54,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/index.html",
+    "method": "GET",
+    "finalUrl": null,
+    "status": null,
+    "statusText": null,
+    "contentType": null,
+    "contentLength": null,
+    "bytes": null,
+    "sha256": null,
+    "headers": {},
+    "allHeaders": {},
+    "savedTo": null,
+    "ms": 10071,
+    "error": "fetch failed"
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/js/markers.js",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/js/markers.js",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/javascript",
+    "contentLength": null,
+    "bytes": 17678,
+    "sha256": "a21175dd376c8ea8df78ff998119016bf8745fb0a0ec5b7f1bcf6d2eb5d34424",
+    "headers": {
+      "content-type": "application/javascript",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "date": "Mon, 07 Dec 2026 10:24:31 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/javascript",
+      "date": "Mon, 07 Dec 2026 10:24:31 GMT",
+      "last-modified": "Sun, 06 Dec 2026 20:01:31 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\dynmap-src\\ria-markers.js",
+    "ms": 3998,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/standalone/config.js",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/standalone/config.js",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "text/javascript; charset=utf-8",
+    "contentLength": "229",
+    "bytes": 229,
+    "sha256": "7f0bee3b52e1d82d63b4c490164fd2ca0e36548617cfae16488a26ad4223b934",
+    "headers": {
+      "content-type": "text/javascript; charset=utf-8",
+      "content-length": "229",
+      "last-modified": "Mon Dec 07 18:24:31 CST 2026",
+      "expires": "Thu, 01 Dec 1994 16:00:00 GMT",
+      "date": "Mon, 07 Dec 2026 10:24:31 GMT",
+      "server": "nginx"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-length": "229",
+      "content-type": "text/javascript; charset=utf-8",
+      "date": "Mon, 07 Dec 2026 10:24:31 GMT",
+      "expires": "Thu, 01 Dec 1994 16:00:00 GMT",
+      "last-modified": "Mon Dec 07 18:24:31 CST 2026",
+      "server": "nginx",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": "D:\\something\\ria-xaero-map-26.2\\docs\\research\\samples\\dynmap-src\\ria-standalone.js",
+    "ms": 56,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json",
+    "method": "GET",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/json",
+    "contentLength": null,
+    "bytes": 74540,
+    "sha256": "f052ba7905cd42c0c2291e864568abcbdddad81d5f996c7453eaafe799c1cb62",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:24:41 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "keep-alive",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:24:41 GMT",
+      "server": "nginx",
+      "transfer-encoding": "chunked",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": null,
+    "ms": 9927,
+    "error": null
+  },
+  {
+    "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json",
+    "method": "HEAD",
+    "finalUrl": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json",
+    "status": 200,
+    "statusText": "OK",
+    "contentType": "application/json",
+    "contentLength": null,
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "headers": {
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:24:44 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "content-encoding": "gzip"
+    },
+    "allHeaders": {
+      "connection": "close",
+      "content-encoding": "gzip",
+      "content-type": "application/json",
+      "date": "Mon, 07 Dec 2026 10:24:44 GMT",
+      "server": "nginx",
+      "vary": "Accept-Encoding",
+      "x-robots-tag": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+    },
+    "savedTo": null,
+    "ms": 3139,
+    "error": null
+  }
+]

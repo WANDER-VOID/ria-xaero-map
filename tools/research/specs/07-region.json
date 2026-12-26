@@ -1,0 +1,66 @@
+[
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-342.jpg",
+  "out": "tiles/zth-flat-a0-region/248_-342.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-341.jpg",
+  "out": "tiles/zth-flat-a0-region/248_-341.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-340.jpg",
+  "out": "tiles/zth-flat-a0-region/248_-340.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-339.jpg",
+  "out": "tiles/zth-flat-a0-region/248_-339.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/249_-342.jpg",
+  "out": "tiles/zth-flat-a0-region/249_-342.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/249_-341.jpg",
+  "out": "tiles/zth-flat-a0-region/249_-341.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/249_-340.jpg",
+  "out": "tiles/zth-flat-a0-region/249_-340.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/249_-339.jpg",
+  "out": "tiles/zth-flat-a0-region/249_-339.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/250_-342.jpg",
+  "out": "tiles/zth-flat-a0-region/250_-342.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/250_-341.jpg",
+  "out": "tiles/zth-flat-a0-region/250_-341.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/250_-340.jpg",
+  "out": "tiles/zth-flat-a0-region/250_-340.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/250_-339.jpg",
+  "out": "tiles/zth-flat-a0-region/250_-339.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/251_-342.jpg",
+  "out": "tiles/zth-flat-a0-region/251_-342.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/251_-341.jpg",
+  "out": "tiles/zth-flat-a0-region/251_-341.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/251_-340.jpg",
+  "out": "tiles/zth-flat-a0-region/251_-340.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/251_-339.jpg",
+  "out": "tiles/zth-flat-a0-region/251_-339.jpg"
+ }
+]

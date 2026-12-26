@@ -1,0 +1,42 @@
+[
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-20_43.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-20_43.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-20_44.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-20_44.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_42.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_42.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_43.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_43.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_44.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_44.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_45.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_45.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_46.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_46.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_47.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_47.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_48.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_48.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-16_49.jpg",
+  "out": "tiles/zth-flat-a0-spawn8/-16_49.jpg"
+ }
+]

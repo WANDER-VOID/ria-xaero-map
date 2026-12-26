@@ -1,0 +1,4 @@
+200 text/plain;charset=utf-8 3351B https://satellite.ria.red/map/_zth/up/configuration
+200 text/plain;charset=utf-8 3350B https://satellite.ria.red/map/_naraku/up/configuration
+200 text/plain;charset=utf-8 3354B https://satellite.ria.red/map/_houtu/up/configuration
+200 text/plain;charset=utf-8 3422B https://satellite.ria.red/map/_eden/up/configuration

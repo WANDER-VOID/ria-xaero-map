@@ -1,0 +1,10 @@
+[
+  { "url": "https://satellite.ria.red/map/_zth/js/map.js", "out": "dynmap-src/ria-map.js" },
+  { "url": "https://satellite.ria.red/map/_zth/js/hdmap.js", "out": "dynmap-src/ria-hdmap.js" },
+  { "url": "https://satellite.ria.red/map/_zth/images/blank.png", "out": "dynmap-src/ria-blank.png" },
+  { "url": "https://satellite.ria.red/map/_zth/index.html", "out": "dynmap-src/ria-index.html" },
+  { "url": "https://satellite.ria.red/map/_zth/js/markers.js", "out": "dynmap-src/ria-markers.js" },
+  { "url": "https://satellite.ria.red/map/_zth/standalone/config.js", "out": "dynmap-src/ria-standalone.js" },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json", "headers": { "If-None-Match": "\"1\"" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json", "method": "HEAD", "noSave": true }
+]

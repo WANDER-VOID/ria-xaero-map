@@ -1,0 +1,6 @@
+[
+  { "url": "https://raw.githubusercontent.com/webbukkit/dynmap/v3.9/DynmapCore/src/main/java/org/dynmap/hdmap/HDMap.java", "out": "dynmap-src/HDMap.java" },
+  { "url": "https://raw.githubusercontent.com/webbukkit/dynmap/v3.9/DynmapCore/src/main/resources/extracted/web/js/hdmap.js", "out": "dynmap-src/hdmap.js" },
+  { "url": "https://raw.githubusercontent.com/webbukkit/dynmap/v3.9/DynmapCore/src/main/java/org/dynmap/MapType.java", "out": "dynmap-src/MapType.java" },
+  { "url": "https://raw.githubusercontent.com/webbukkit/dynmap/v3.9/DynmapCore/src/main/java/org/dynmap/hdmap/HDMapTile.java", "out": "dynmap-src/HDMapTile.java" }
+]

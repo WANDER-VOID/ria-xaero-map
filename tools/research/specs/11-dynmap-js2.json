@@ -1,0 +1,5 @@
+[
+  { "url": "https://raw.githubusercontent.com/webbukkit/dynmap/master/DynmapCore/src/main/resources/extracted/web/js/map.js", "out": "dynmap-src/map.js" },
+  { "url": "https://raw.githubusercontent.com/webbukkit/dynmap/master/DynmapCore/src/main/resources/extracted/web/js/markers.js", "out": "dynmap-src/markers.js" },
+  { "url": "https://raw.githubusercontent.com/webbukkit/dynmap/master/DynmapCore/src/main/resources/extracted/web/js/dynmaputils.js", "out": "dynmap-src/dynmaputils.js" }
+]

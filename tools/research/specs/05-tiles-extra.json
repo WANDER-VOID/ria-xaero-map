@@ -1,0 +1,130 @@
+[
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/500_-500/zzzzz_16000_-16000.jpg",
+  "out": "tiles/missing/far_50000.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/312_312/9999_9999.jpg",
+  "out": "tiles/missing/far_native.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-339.png",
+  "out": "tiles/missing/ext_png.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/t/0_0/0_0.jpg",
+  "out": "tiles/surface-sample.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/world/t/0_0/z_0_0.jpg",
+  "out": "tiles/surface-sample-z1.jpg"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N1.png",
+  "out": "icons/zth/N1.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N2.png",
+  "out": "icons/zth/N2.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N3.png",
+  "out": "icons/zth/N3.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N4.png",
+  "out": "icons/zth/N4.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/orangeflag.png",
+  "out": "icons/zth/orangeflag.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/pin.png",
+  "out": "icons/zth/pin.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/world.png",
+  "out": "icons/zth/world.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/default.png",
+  "out": "icons/zth/default.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/bricks.png",
+  "out": "icons/zth/bricks.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/SAS_110px.png",
+  "out": "icons/zth/SAS_110px.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/SA3_40px.png",
+  "out": "icons/zth/SA3_40px.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/TR100px.png",
+  "out": "icons/zth/TR100px.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/TR100px.png.png",
+  "out": "icons/zth/TR100px.png.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/codusk.png",
+  "out": "icons/zth/codusk.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/go.png",
+  "out": "icons/zth/go.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/temple.png",
+  "out": "icons/zth/temple.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/redflag.png",
+  "out": "icons/houtu/redflag.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/1.png",
+  "out": "icons/eden/1.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/NarakuPortal1.png",
+  "out": "icons/naraku/NarakuPortal1.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_houtu/tiles/_markers_/N1.png",
+  "out": "icons/houtu/N1.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_eden/tiles/_markers_/1.png",
+  "out": "icons/eden/1-houtu-check.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_naraku/tiles/_markers_/NarakuPortal1.png",
+  "out": "icons/naraku/NarakuPortal1-houtu-check.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/does-not-exist-icon.png",
+  "out": "icons/missing-icon.png"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json",
+  "out": "markers/zth-marker_world.json"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_naraku/tiles/_markers_/marker_world.json",
+  "out": "markers/naraku-marker_world.json"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_houtu/tiles/_markers_/marker_world.json",
+  "out": "markers/houtu-marker_world.json"
+ },
+ {
+  "url": "https://satellite.ria.red/map/_eden/tiles/_markers_/marker_world.json",
+  "out": "markers/eden-marker_world.json"
+ }
+]

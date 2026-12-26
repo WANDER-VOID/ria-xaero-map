@@ -1,0 +1,46 @@
+{"sets": {"Expo\u4E28\u84B8\u6C7D\u96C6\u4F1A": {"hide": false,"circles": {}
+,"areas": {}
+,"label": "Expo\u4E28\u84B8\u6C7D\u96C6\u4F1A","markers": {"marker_1": {"markup": false,"x": -2014.45,"icon": "orangeflag","y": 90.00,"dim": "16x16","z": 1843.68,"label": "Expo#1\u4F1A\u573A"}
+,"marker_2": {"markup": false,"x": 4182.55,"icon": "orangeflag","y": 70.00,"dim": "16x16","z": 4355.44,"label": "Expo#2\u4F1A\u573A"}
+}
+,"lines": {}
+,"layerprio": 0}
+,"\u5171\u9E23\u5730\u6807": {"hide": false,"circles": {}
+,"areas": {}
+,"label": "\u5171\u9E23\u5730\u6807","markers": {"marker_5": {"markup": false,"x": -125.00,"icon": "1","y": 70.00,"dim": "32x32","z": 331.00,"label": "\u5CD9\u6E1F"}
+,"marker_6": {"markup": false,"x": 1555.00,"icon": "2","y": 104.00,"dim": "32x32","z": -106.00,"label": "\u96EA\u751C\u751C\u5708\u5C71"}
+,"marker_7": {"markup": false,"x": -581.00,"icon": "3","y": 73.00,"dim": "32x32","z": 638.00,"label": "\u62B9\u5C9A"}
+,"marker_8": {"markup": false,"x": 714.00,"icon": "3","y": 94.00,"dim": "32x32","z": -273.00,"label": "\u55B5\u6A31"}
+,"marker_9": {"markup": false,"x": 1126.00,"icon": "2","y": 65.00,"dim": "32x32","z": 2336.00,"label": "\u591C\u83BA\u6E2F"}
+,"marker_23": {"markup": false,"x": -3172.21,"icon": "3","y": 64.00,"dim": "32x32","z": 2994.62,"label": "\u8482\u7279\u5170"}
+,"marker_12": {"markup": false,"x": -2268.74,"icon": "3","y": -58.50,"dim": "32x32","z": 2436.57,"label": "\u77F3\u82F1\u5730"}
+,"marker_24": {"markup": false,"x": 3602.55,"icon": "3","y": 96.00,"dim": "32x32","z": 198.54,"label": "\u8428\u6CD5\u745E\u5B89"}
+,"marker_13": {"markup": false,"x": -341.50,"icon": "2","y": 78.50,"dim": "32x32","z": -3867.50,"label": "\u8054\u5408\u5DE5\u4E1A"}
+,"marker_21": {"markup": false,"x": 2858.54,"icon": "2","y": 80.00,"dim": "32x32","z": -222.52,"label": "\u8776\u6E7E"}
+,"marker_10": {"markup": false,"x": -1240.39,"icon": "2","y": 64.00,"dim": "32x32","z": 294.48,"label": "\u4F0A\u7538\u5929\u6587\u949F\u535A\u7269\u9986"}
+,"marker_22": {"markup": false,"x": 2725.37,"icon": "2","y": 80.00,"dim": "32x32","z": 1869.45,"label": "\u96EA\u753A"}
+,"marker_11": {"markup": false,"x": -171.37,"icon": "3","y": 89.00,"dim": "32x32","z": 2092.50,"label": "\u7EFF\u821F"}
+,"marker_1": {"markup": false,"x": 1913.00,"icon": "1","y": 68.00,"dim": "32x32","z": -1953.00,"label": "\u5361\u5361\u5229\u79D1\u6751"}
+,"marker_20": {"markup": false,"x": 3766.51,"icon": "3","y": 78.00,"dim": "32x32","z": 1884.47,"label": "\u665A\u79CB"}
+,"marker_2": {"markup": false,"x": -192.00,"icon": "1","y": 80.00,"dim": "32x32","z": -1472.00,"label": "\u9E26\u7FBD"}
+,"marker_3": {"markup": false,"x": 1572.00,"icon": "2","y": 97.00,"dim": "32x32","z": -665.00,"label": "\u5343\u67F1\u5927\u5385"}
+,"marker_4": {"markup": false,"x": 1284.48,"icon": "3","y": 71.50,"dim": "32x32","z": -1954.44,"label": "\u6668\u9E22"}
+,"marker_18": {"markup": false,"x": -1258.49,"icon": "1","y": 63.00,"dim": "32x32","z": -847.63,"label": "\u689F\u578B\u5B89\u5168\u5C4B"}
+,"marker_19": {"markup": false,"x": 787.51,"icon": "2","y": 72.00,"dim": "32x32","z": 3335.43,"label": "\u679D\u6C5F\u00B7\u7FF0\u5EFA\u753A"}
+,"marker_16": {"markup": false,"x": 321.20,"icon": "2","y": 72.00,"dim": "32x32","z": -1279.46,"label": "\u8BFA\u5FB7\u65BD\u6CF0\u56E0"}
+,"marker_17": {"markup": false,"x": -2110.73,"icon": "3","y": 70.00,"dim": "32x32","z": -1263.47,"label": "\u65F6\u9645\u5DE5\u4E1A\u533A"}
+,"marker_15": {"markup": false,"x": 867.60,"icon": "2","y": 64.00,"dim": "32x32","z": 1373.19,"label": "\u8309\u8389"}
+}
+,"lines": {}
+,"layerprio": 0}
+,"markers": {"hide": false,"circles": {}
+,"areas": {"_worldborder_world": {"fillcolor": "#000000","ytop": 64.00,"color": "#FF0000","markup": false,"x": [-5049.50,-5049.50,5050.50,5050.50]
+,"weight": 3,"z": [-5049.50,5050.50,5050.50,-5049.50]
+,"ybottom": 64.00,"label": "Border","opacity": 0.80,"fillopacity": 0.00}
+}
+,"label": "Markers","markers": {"_spawn_world": {"markup": false,"x": -812.00,"icon": "world","y": 35.00,"dim": "16x16","z": -808.00,"label": "Spawn"}
+}
+,"lines": {}
+,"layerprio": 0}
+}
+,"timestamp": 1796638747847}

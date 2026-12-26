@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "wander.riamap.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"GuiMapMixin",
+		"MapElementRenderHandlerMixin",
+		"WaypointRenderProviderMixin",
+		"WaypointRendererMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

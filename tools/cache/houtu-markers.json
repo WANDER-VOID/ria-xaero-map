@@ -1,0 +1,78 @@
+{"sets": {"chunky.markerset": {"hide": false,"circles": {}
+,"areas": {}
+,"label": "World Border","markers": {}
+,"lines": {}
+,"layerprio": 0}
+,"Tori": {"hide": false,"circles": {}
+,"areas": {}
+,"label": "\u5171\u9E23\u5730\u6807","markers": {"\u51B7\u51BD\u8C37\u7684\u4F0A\u9C81\u5E2D\u5C14": {"markup": false,"x": 1373.00,"icon": "N2","y": 104.00,"dim": "32x32","z": -613.00,"label": "\u51B7\u51BD\u8C37\u7684\u4F0A\u9C81\u5E2D\u5C14"}
+,"marker_5": {"markup": false,"x": -3061.00,"icon": "N4","y": 132.00,"dim": "32x32","z": -1320.00,"label": "\u5B89\u7DF9\u65AF"}
+,"marker_6": {"markup": false,"x": -2399.00,"icon": "N2","y": 74.00,"dim": "32x32","z": 4138.00,"label": "\u4EA4\u901A\u5C401\u53F7\u5C55\u573A"}
+,"marker_8": {"markup": false,"x": -4578.00,"icon": "N3","y": 65.00,"dim": "32x32","z": -2619.00,"label": "\u8FF7\u9014\u7AF9\u6797"}
+,"marker_9": {"markup": false,"x": -4340.00,"icon": "N2","y": 138.00,"dim": "32x32","z": -2999.00,"label": "\u8F1D\u91DD\u57CE"}
+,"marker_12": {"markup": false,"x": 4135.00,"icon": "N3","y": -58.00,"dim": "32x32","z": 4519.00,"label": "\u9C7C\u514B\u5DE5\u4E1A"}
+,"marker_13": {"markup": false,"x": 1496.00,"icon": "N3","y": 71.00,"dim": "32x32","z": -531.00,"label": "\u6781\u5149\u9A7F\u7AD9"}
+,"marker_10": {"markup": false,"x": -1757.00,"icon": "N1","y": 75.00,"dim": "32x32","z": -4142.00,"label": "\u6D77\u5CED"}
+,"marker_11": {"markup": false,"x": -3971.00,"icon": "N2","y": 71.00,"dim": "32x32","z": 984.00,"label": "\u535A\u4E3D\u795E\u793E"}
+,"marker_1": {"markup": false,"x": -2624.00,"icon": "N3","y": 149.00,"dim": "32x32","z": -1070.00,"label": "\u6EAF\u6708\u00B7\u971C\u5CE6"}
+,"marker_2": {"markup": false,"x": 181.00,"icon": "N4","y": 77.00,"dim": "32x32","z": 4297.00,"label": "\u9647\u8FB0\u00B7\u7389\u9E3E\u6E2F"}
+,"marker_3": {"markup": false,"x": 831.00,"icon": "N4","y": 96.00,"dim": "32x32","z": -3902.00,"label": "\u661F\u70E8\u6E7E"}
+,"marker_4": {"markup": false,"x": -516.00,"icon": "N1","y": 69.00,"dim": "32x32","z": 123.00,"label": "\u54A9\u54A9\u6751"}
+,"marker_18": {"markup": false,"x": -6322.00,"icon": "N2","y": 126.00,"dim": "32x32","z": 5849.00,"label": "\u5795\u5BB5\u57CE"}
+,"marker_19": {"markup": false,"x": 5881.00,"icon": "N1","y": 73.00,"dim": "32x32","z": -3347.00,"label": "\u6EE8\u6D77\u767D\u6749\u5C7F"}
+,"marker_16": {"markup": false,"x": -3557.00,"icon": "N3","y": 72.00,"dim": "32x32","z": -1819.00,"label": "\u963F\u65AF\u62DC\u5C14"}
+,"marker_17": {"markup": false,"x": 5956.00,"icon": "orangeflag","y": -10.00,"dim": "16x16","z": 6002.00,"label": "\u6E0A\u6DF1\u5947\u6D1E"}
+,"marker_14": {"markup": false,"x": -3457.00,"icon": "N2","y": 116.00,"dim": "32x32","z": -1250.00,"label": "\u6EAF\u6708\u00B7\u51B0\u6E56"}
+,"marker_15": {"markup": false,"x": 201.00,"icon": "N2","y": 74.00,"dim": "32x32","z": 3951.00,"label": "\u9647\u8FB0\u00B7\u6D63\u718A\u5821"}
+,"marker_23": {"markup": false,"x": -6797.00,"icon": "N3","y": 66.00,"dim": "32x32","z": -4762.00,"label": "\u754C\u5712"}
+,"marker_24": {"markup": false,"x": -6934.00,"icon": "N2","y": 64.00,"dim": "32x32","z": -2415.00,"label": "hy\u82B1\u5C7F"}
+,"marker_21": {"markup": false,"x": -7196.00,"icon": "N2","y": 58.00,"dim": "32x32","z": 462.00,"label": "\u9B54\u5973\u88C1\u5224\u6240"}
+,"marker_22": {"markup": false,"x": 649.00,"icon": "N3","y": 64.00,"dim": "32x32","z": 179.00,"label": "\u8526\u5C4B"}
+,"marker_20": {"markup": false,"x": -4905.00,"icon": "orangeflag","y": 69.00,"dim": "16x16","z": 6352.00,"label": "\u6D1B\u5C71\u57FA\u5730"}
+,"marker_25": {"markup": false,"x": -3897.00,"icon": "N2","y": 112.00,"dim": "32x32","z": -905.00,"label": "\u6C81\u82B3\u5CE1"}
+}
+,"lines": {}
+,"layerprio": 2,"showlabels": true}
+,"residence.markerset": {"hide": false,"circles": {}
+,"areas": {"main.deepdark_ls": {"fillcolor": "#FFFF00","ytop": 64.00,"color": "#FF0000","markup": true,"x": [-2110.00,-2110.00,-1990.00,-1990.00]
+,"weight": 3,"z": [-4901.00,-4782.00,-4782.00,-4901.00]
+,"ybottom": 64.00,"label": "deepdark_ls","opacity": 0.30,"fillopacity": 0.30,"desc": "<div><div><span style=\"font-size:140%;font-weight:bold\">deepdark_ls<\/span><br \/> \u6240\u6709\u8005: <span style=\"font-weight:bold\">_ToKino<\/span><br \/>\u9886\u5730\u516C\u5171\u6743\u9650: <br \/><span style=\"font-weight:bold\">chorustp: false<br \/>grow: false<br \/>nanimals: false<br \/>nodurability: true<br \/>craft: false<br \/>destroy: false<br \/>nametag: false<br \/>spread: true<br \/>keepexp: true<br \/>enderpearl: false<br \/>keepinv: true<br \/>build: false<br \/>elytra: true<br \/>dragongrief: false<br \/>place: false<br \/>nmonsters: false<br \/>tp: true<\/span><\/div><\/div>"}
+,"deepdark_ls_start.deepdark_ls.deepdark_ls_start": {"fillcolor": "#FFFF00","ytop": 64.00,"color": "#FF0000","markup": true,"x": [-2004.00,-2004.00,-2001.00,-2001.00]
+,"weight": 3,"z": [-4842.00,-4836.00,-4836.00,-4842.00]
+,"ybottom": 64.00,"label": "deepdark_ls.deepdark_ls_start","opacity": 0.30,"fillopacity": 0.30,"desc": "<div><div><span style=\"font-size:140%;font-weight:bold\">deepdark_ls.deepdark_ls_start<\/span><br \/> \u6240\u6709\u8005: <span style=\"font-weight:bold\">_ToKino<\/span><br \/>\u9886\u5730\u516C\u5171\u6743\u9650: <br \/><span style=\"font-weight:bold\">tp: true<\/span><\/div><\/div>"}
+,"main.GS": {"fillcolor": "#FFFF00","ytop": 64.00,"color": "#FF0000","markup": true,"x": [605.00,605.00,626.00,626.00]
+,"weight": 3,"z": [-4119.00,-4098.00,-4098.00,-4119.00]
+,"ybottom": 64.00,"label": "GS","opacity": 0.30,"fillopacity": 0.30,"desc": "<div><div><span style=\"font-size:140%;font-weight:bold\">GS<\/span><br \/> \u6240\u6709\u8005: <span style=\"font-weight:bold\">_ToKino<\/span><br \/>\u9886\u5730\u516C\u5171\u6743\u9650: <br \/><span style=\"font-weight:bold\">feed: true<br \/>commandblock: true<br \/>falldamage: false<br \/>build: true<br \/>craft: true<br \/>destroy: true<br \/>nmonsters: false<br \/>command: true<\/span><\/div><\/div>"}
+,"main.TNTSHOTfirst": {"fillcolor": "#FFFF00","ytop": 64.00,"color": "#FF0000","markup": true,"x": [3864.00,3864.00,3961.00,3961.00]
+,"weight": 3,"z": [3997.00,4137.00,4137.00,3997.00]
+,"ybottom": 64.00,"label": "TNTSHOTfirst","opacity": 0.30,"fillopacity": 0.30,"desc": "<div><div><span style=\"font-size:140%;font-weight:bold\">TNTSHOTfirst<\/span><br \/> \u6240\u6709\u8005: <span style=\"font-weight:bold\">Riako_Aka<\/span><br \/>\u9886\u5730\u516C\u5171\u6743\u9650: <br \/><span style=\"font-weight:bold\">damage: true<br \/>keepinv: true<br \/>falldamage: false<br \/>destroy: false<br \/>monsters: false<br \/>tnt: false<br \/>pvp: false<br \/>place: false<br \/>phantomspawn: false<\/span><\/div><\/div>"}
+,"main.actionchoice": {"fillcolor": "#FFFF00","ytop": 64.00,"color": "#FF0000","markup": true,"x": [1008.00,1008.00,1041.00,1041.00]
+,"weight": 3,"z": [1008.00,1041.00,1041.00,1008.00]
+,"ybottom": 64.00,"label": "actionchoice","opacity": 0.30,"fillopacity": 0.30,"desc": "<div><div><span style=\"font-size:140%;font-weight:bold\">actionchoice<\/span><br \/> \u6240\u6709\u8005: <span style=\"font-weight:bold\">_ToKino<\/span><br \/>\u9886\u5730\u516C\u5171\u6743\u9650: <br \/><span style=\"font-weight:bold\">brush: false<br \/>door: false<br \/>waterflow: false<br \/>egg: false<br \/>nanimals: false<br \/>nodurability: true<br \/>craft: false<br \/>destroy: false<br \/>pvp: true<br \/>keepexp: true<br \/>enderpearl: false<br \/>iceform: true<br \/>keepinv: true<br \/>build: false<br \/>dragongrief: true<br \/>flowerpot: false<br \/>trample: false<br \/>place: false<br \/>tnt: false<br \/>nmonsters: false<\/span><\/div><\/div>"}
+,"deepdark_ls_boss.deepdark_ls.deepdark_ls_boss": {"fillcolor": "#FFFF00","ytop": 64.00,"color": "#FF0000","markup": true,"x": [-2055.00,-2055.00,-2052.00,-2052.00]
+,"weight": 3,"z": [-4850.00,-4828.00,-4828.00,-4850.00]
+,"ybottom": 64.00,"label": "deepdark_ls.deepdark_ls_boss","opacity": 0.30,"fillopacity": 0.30,"desc": "<div><div><span style=\"font-size:140%;font-weight:bold\">deepdark_ls.deepdark_ls_boss<\/span><br \/> \u6240\u6709\u8005: <span style=\"font-weight:bold\">_ToKino<\/span><br \/>\u9886\u5730\u516C\u5171\u6743\u9650: <br \/><span style=\"font-weight:bold\">tp: true<br \/>egg: false<\/span><\/div><\/div>"}
+,"deepdark_ls_lobby.deepdark_ls.deepdark_ls_lobby": {"fillcolor": "#FFFF00","ytop": 64.00,"color": "#FF0000","markup": true,"x": [-2056.00,-2056.00,-2011.00,-2011.00]
+,"weight": 3,"z": [-4855.00,-4821.00,-4821.00,-4855.00]
+,"ybottom": 64.00,"label": "deepdark_ls.deepdark_ls_lobby","opacity": 0.30,"fillopacity": 0.30,"desc": "<div><div><span style=\"font-size:140%;font-weight:bold\">deepdark_ls.deepdark_ls_lobby<\/span><br \/> \u6240\u6709\u8005: <span style=\"font-weight:bold\">_ToKino<\/span><br \/>\u9886\u5730\u516C\u5171\u6743\u9650: <br \/><span style=\"font-weight:bold\">tp: true<\/span><\/div><\/div>"}
+}
+,"label": "Residence","markers": {}
+,"lines": {}
+,"layerprio": 1}
+,"markers": {"hide": false,"circles": {}
+,"areas": {"_worldborder_world": {"fillcolor": "#000000","ytop": 64.00,"color": "#FF0000","markup": false,"x": [-8499.50,8500.50,8500.50,-8499.50]
+,"weight": 3,"z": [-8499.50,-8499.50,8500.50,8500.50]
+,"ybottom": 64.00,"label": "\u8FB9\u754C","opacity": 0.80,"fillopacity": 0.00}
+}
+,"label": "Markers","markers": {"_spawn_world": {"markup": false,"x": 1666.00,"icon": "world","y": 108.00,"dim": "16x16","z": -933.00,"label": "\u51FA\u751F\u70B9"}
+,"marker_1": {"markup": false,"x": 1164.00,"icon": "redflag","y": 89.00,"dim": "16x16","z": -922.00,"label": "\u4E2D\u5927\u9646\u5730\u533A\u9A7F\u7AD9"}
+,"marker_2": {"markup": false,"x": 4160.00,"icon": "redflag","y": 65.00,"dim": "16x16","z": -3135.00,"label": "\u4E1C\u5927\u9646\u5730\u533A\u9A7F\u7AD9"}
+,"marker_3": {"markup": false,"x": 2045.00,"icon": "redflag","y": 63.00,"dim": "16x16","z": 3034.00,"label": "\u4E1C\u5357\u9646\u7F18\u5730\u533A\u9A7F\u7AD9"}
+,"marker_4": {"markup": false,"x": -3157.00,"icon": "redflag","y": 113.00,"dim": "16x16","z": 4665.00,"label": "\u897F\u5357\u9646\u7F18\u5730\u533A\u9A7F\u7AD9"}
+,"marker_5": {"markup": false,"x": -3758.00,"icon": "redflag","y": 129.00,"dim": "16x16","z": -484.00,"label": "\u897F\u5927\u9646\u5730\u533A\u9A7F\u7AD9"}
+,"marker_6": {"markup": false,"x": -1517.00,"icon": "redflag","y": 73.00,"dim": "16x16","z": -3684.00,"label": "\u5317\u5927\u9646\u5730\u533A\u9A7F\u7AD9"}
+}
+,"lines": {}
+,"layerprio": 0}
+}
+,"timestamp": 1796638352127}

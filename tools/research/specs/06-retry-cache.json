@@ -1,0 +1,16 @@
+[
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/z_248_-338.jpg", "out": "tiles/retry/z_248_-338.jpg" },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/zz_248_-336.jpg", "out": "tiles/retry/zz_248_-336.jpg" },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/zzz_248_-336.jpg", "out": "tiles/retry/zzz_248_-336.jpg" },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/-1_1/-21_48.jpg", "out": "tiles/retry/-21_48.jpg" },
+
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/zz_248_-336.jpg", "headers": { "If-None-Match": "\"x\"" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-339.jpg", "headers": { "If-None-Match": "\"1398150911\"" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-339.jpg", "headers": { "If-Modified-Since": "Tue, 25 Aug 2026 07:47:23 GMT" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/up/configuration", "headers": { "If-Modified-Since": "Mon, 07 Dec 2026 10:14:37 GMT" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/up/configuration", "headers": { "If-None-Match": "W/\"1\"" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/marker_world.json", "headers": { "If-Modified-Since": "Mon, 07 Dec 2026 10:19:11 GMT" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/up/world/world/0", "headers": { "If-Modified-Since": "Mon, 07 Dec 2026 10:16:29 GMT" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/_markers_/N1.png", "headers": { "If-None-Match": "*" }, "noSave": true },
+  { "url": "https://satellite.ria.red/map/_zth/tiles/world/flat/7_-11/248_-339.jpg", "method": "HEAD", "noSave": true }
+]

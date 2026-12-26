@@ -1,0 +1,67 @@
+hTimeout),super.remove()}handlePeriodicRefresh(){this._map&&this.refresh(),this.refreshTimeout=setTimeout(()=>this.handlePeriodicRefresh(),this.options.tileUpdateInterval)}};
+let bt=To;
+bt.genericLoadError=new Error("Tile failed to load");
+class Ba extends bt{constructor(t){super(t),this._store=_(),this._nightUnwatch=null,this._updateUnwatch=null,this._updateFrame=0,this._namedTiles=Object.seal(new Map),this._pendingUpdates=d(()=>!!this._store.state.pendingTileUpdates.length),this._night=d(()=>this._store.getters.night)}onAdd(t){return super.onAdd(t),this._updateUnwatch=M(this._pendingUpdates,(o,a)=>{o&&!a&&!this._updateFrame&&this.handlePendingUpdates()}),this._nightUnwatch=M(this._night,()=>{this.options.nightAndDay&&this.redraw()}),this}getTileName(t){const o=this.getTileInfo(t);
+return o.y=-o.y,o.scaledy=o.y>>5,`${o.prefix}${o.nightday}/${o.scaledx}_${o.scaledy}/${o.zoom}${o.x}_${o.y}.${o.fmt}`}getTileUrl(t){return this.getTileUrlFromName(this.getTileName(t))}getTileUrlFromName(t,o){let a=this.options.baseUrl+t;
+return typeof o!="undefined"&&(a+=a.indexOf("?")===-1?`?timestamp=${o}`:`&timestamp=${o}`),a}updateNamedTile(t,o){const a=this._namedTiles.get(t);
+a&&(a.classList.remove("leaflet-tile-loaded"),a.dataset.src=this.getTileUrlFromName(t,o),this.loadQueue.push(a),this.tickLoadQueue())}createTile(t,o){const a=super.createTile(t,o);
+return a.tileName=this.getTileName(t),this._namedTiles.set(a.tileName,a),a}_abortLoading(){let t;
+for(const o in this._tiles)!Object.prototype.hasOwnProperty.call(this._tiles,o)||(t=this._tiles[o],t.coords.z!==this._tileZoom&&t.loaded&&t.el&&t.el.tileName&&this._namedTiles.delete(t.el.tileName));
+super._abortLoading.call(this)}_removeTile(t){const o=this._tiles[t];
+if(!o)return;
+const a=o.el.tileName;
+a&&this._namedTiles.delete(a),super._removeTile.call(this,t)}zoomprefix(t){return"z".repeat(t)+(t===0?"":"_")}getTileInfo(t){const o=this._getZoomForUrl(),a=Math.max(0,o-(this.options.extraZoomLevels||0)),r=1<<a,i=r*t.x,n=r*t.y;
+return{prefix:this.options.prefix||"",nightday:this.options.nightAndDay&&!this._night.value?"_day":"",scaledx:i>>5,scaledy:n>>5,zoom:this.zoomprefix(a),zoomprefix:a==0?"":this.zoomprefix(a)+"_",x:i,y:n,fmt:this.options.imageFormat||"png"}}async handlePendingUpdates(){const t=await this._store.dispatch(R.POP_TILE_UPDATES,10);
+for(const o of t)this.updateNamedTile(o.name,o.timestamp);
+this._pendingUpdates.value?this._updateFrame=requestAnimationFrame(()=>this.handlePendingUpdates()):this._updateFrame=0}remove(){return super.remove(),this._nightUnwatch&&this._nightUnwatch(),this._updateFrame&&cancelAnimationFrame(this._updateFrame),this._updateUnwatch&&this._updateUnwatch(),this}}class Ke extends me{constructor(t){super(t),this.configurationAbort=void 0,this.markersAbort=void 0,this.updateAbort=void 0,this.updatesEnabled=!1,this.updateTimeout=null,this.updateTimestamp=new Date,this.updateInterval=3e3,this.markerSets=new Map,this.markers=new Map,this.validateConfig()}validateConfig(){if(typeof this.config!="undefined"){if(!this.config||this.config.constructor!==Object)throw new K("Dynmap configuration object missing");
+if(!this.config.configuration)throw new K("Dynmap configuration URL missing");
+if(!this.config.update)throw new K("Dynmap update URL missing");
+if(!this.config.markers)throw new K("Dynmap markers URL missing");
+if(!this.config.tiles)throw new K("Dynmap tiles URL missing");
+if(!this.config.sendmessage)throw new K("Dynmap sendmessage URL missing")}}async getMarkerSets(t){const o=`${this.config.markers}_markers_/marker_${t.name}.json`;
+this.markersAbort&&this.markersAbort.abort(),this.markersAbort=new AbortController;
+const a=await this.getJSON(o,this.markersAbort.signal);
+a.sets=a.sets||{};
+for(const r in a.sets){if(!Object.prototype.hasOwnProperty.call(a.sets,r))continue;
+const i=a.sets[r],n=Lo(r,i),s=new Map;
+Ua(i.markers||{},s,this.config),Pa(i.areas||{},s),Na(i.lines||{},s),Ra(i.circles||{},s),this.markerSets.set(r,n),this.markers.set(r,s)}}async loadServerConfiguration(){this.configurationAbort&&this.configurationAbort.abort(),this.configurationAbort=new AbortController;
+const t=await this.getJSON(this.config.configuration,this.configurationAbort.signal);
+if(t.error)throw new Error(t.error);
+const o=Ma(t);
+this.updateInterval=t.updaterate||3e3,this.store.commit(c.SET_SERVER_CONFIGURATION,o),this.store.commit(c.SET_SERVER_CONFIGURATION_HASH,t.confighash||0),this.store.commit(c.SET_MAX_PLAYERS,t.maxcount||0),this.store.commit(c.SET_SERVER_MESSAGES,Ia(t)),this.store.commit(c.SET_WORLDS,za(t,this.config)),this.store.commit(c.SET_COMPONENTS,$a(t,this.config)),this.store.commit(c.SET_LOGGED_IN,t.loggedin||!1)}async populateWorld(t){await this.getMarkerSets(t),this.store.commit(c.SET_MARKER_SETS,this.markerSets),this.store.commit(c.SET_MARKERS,this.markers),this.markerSets.clear(),this.markers.clear()}createTileLayer(t){return new Ba(t)}async getUpdate(){let t=this.config.update;
+t=t.replace("{world}",this.store.state.currentWorld.name),t=t.replace("{timestamp}",this.updateTimestamp.getTime().toString()),this.updateAbort&&this.updateAbort.abort(),this.updateAbort=new AbortController;
+const o=await this.getJSON(t,this.updateAbort.signal),a=new Set,r=Oa(o.updates||[],this.updateTimestamp,this.config),i={timeOfDay:o.servertime||0,thundering:o.isThundering||!1,raining:o.hasStorm||!1};
+(o.players||[]).forEach(n=>{const s=n.world&&n.world!=="-some-other-bogus-world-"?n.world:void 0;
+a.add({name:n.account||"",displayName:n.name||"",health:n.health||0,armor:n.armor||0,sort:n.sort||0,hidden:!s,location:{x:isNaN(n.x)?0:n.x+.5,y:isNaN(n.y)?0:n.y,z:isNaN(n.z)?0:n.z+.5,world:s}})}),this.updateTimestamp=new Date(o.timestamp||0),this.store.commit(c.SET_WORLD_STATE,i),this.store.commit(c.ADD_MARKER_SET_UPDATES,r.markerSets),this.store.commit(c.ADD_MARKER_UPDATES,r.markers),this.store.commit(c.ADD_TILE_UPDATES,r.tiles),this.store.commit(c.ADD_CHAT,r.chat),o.confighash&&this.store.commit(c.SET_SERVER_CONFIGURATION_HASH,o.confighash),await this.store.dispatch(R.SET_PLAYERS,a)}sendChatMessage(t){return this.store.state.components.chatSending?fetch(this.config.sendmessage,{method:"POST",credentials:"include",body:JSON.stringify({name:null,message:t})}).then(o=>{if(o.status===403)throw new lt(this.store.state.messages.chatErrorCooldown.replace("%interval%",this.store.state.components.chatSending.cooldown.toString()));
+if(!o.ok)throw new Error("Network request failed");
+return o.json()}).then(o=>{if(o.error!=="none")throw new lt(this.store.state.messages.chatErrorNotAllowed)}).catch(o=>{throw o instanceof lt||(console.error(this.store.state.messages.chatErrorUnknown),console.trace(o)),o}):Promise.reject(this.store.state.messages.chatErrorDisabled)}startUpdates(){this.updatesEnabled=!0,this.update()}async update(){try{await this.getUpdate()}finally{this.updatesEnabled&&(this.updateTimeout&&clearTimeout(this.updateTimeout),this.updateTimeout=setTimeout(()=>this.update(),this.updateInterval))}}stopUpdates(){this.updatesEnabled=!1,this.updateTimeout&&clearTimeout(this.updateTimeout),this.updateTimeout=null,this.configurationAbort&&this.configurationAbort.abort(),this.updateAbort&&this.updateAbort.abort(),this.markersAbort&&this.markersAbort.abort()}async login(t){if(!this.store.getters.loginEnabled)return Promise.reject(this.store.state.messages.loginErrorDisabled);
+this.store.commit(c.SET_LOGGED_IN,!1);
+try{const o=new URLSearchParams;
+switch(o.append("j_username",t.username||""),o.append("j_password",t.password||""),(await Ke.fetchJSON(this.config.login,{method:"POST",body:o})).result){case"success":this.store.commit(c.SET_LOGGED_IN,!0);
+return;
+case"loginfailed":return Promise.reject(this.store.state.messages.loginErrorIncorrect);
+default:return Promise.reject(this.store.state.messages.loginErrorUnknown)}}catch(o){return console.error(this.store.state.messages.loginErrorUnknown),console.trace(o),Promise.reject(this.store.state.messages.loginErrorUnknown)}}async logout(){if(!this.store.getters.loginEnabled)return Promise.reject(this.store.state.messages.loginErrorDisabled);
+try{await Ke.fetchJSON(this.config.login,{method:"POST"}),this.store.commit(c.SET_LOGGED_IN,!1)}catch{return Promise.reject(this.store.state.messages.logoutErrorUnknown)}}async register(t){if(!this.store.getters.loginEnabled)return Promise.reject(this.store.state.messages.loginErrorDisabled);
+this.store.commit(c.SET_LOGGED_IN,!1);
+try{const o=new URLSearchParams;
+switch(o.append("j_username",t.username||""),o.append("j_password",t.password||""),o.append("j_verify_password",t.password||""),o.append("j_passcode",t.code||""),(await Ke.fetchJSON(this.config.register,{method:"POST",body:o})).result){case"success":this.store.commit(c.SET_LOGGED_IN,!0);
+return;
+case"verifyfailed":return Promise.reject(this.store.state.messages.registerErrorVerifyFailed);
+case"registerfailed":return Promise.reject(this.store.state.messages.registerErrorIncorrect);
+default:return Promise.reject(this.store.state.messages.registerErrorUnknown)}}catch(o){return console.error(this.store.state.messages.registerErrorUnknown),console.trace(o),Promise.reject(this.store.state.messages.registerErrorUnknown)}}async getJSON(t,o){return me.fetchJSON(t,{signal:o,credentials:"include"}).then(a=>{if(a.error==="login-required")throw this.store.commit(c.SET_LOGIN_REQUIRED,!0),new Error("Login required");
+return a})}}const Ha=1,It=new Map,Nt=new Map,vt=(e,t)=>{if(It.has(e))throw new TypeError(`${e} is already registered`);
+It.set(e,t)},Wa=e=>Nt.get(e),Va=e=>{const t=`
+Check your server configuration in index.html is correct.`,o=new Map;
+if(!Object.keys(e).length)throw new K(`No servers defined. ${t}`);
+for(const a in e){if(!Object.hasOwnProperty.call(e,a))continue;
+const r=e[a];
+let i=!1;
+for(const n of It)if(r&&Object.hasOwnProperty.call(r,n[0])){try{Nt.set(a,new n[1](r[n[0]]))}catch(s){throw s.message=`Server "${a}": ${s.message}. ${t}`,s}o.set(a,r),i=!0}if(!i)throw new K(`Server "${a}": No configuration found for any supported map type. ${t}`);
+r.id=a}return o},Za=e=>{const t=`
+Check your standalone/config.js file exists and is being loaded correctly.`,o=new Map;
+o.set("dynmap",{id:"dynmap",label:"dynmap",dynmap:e});
+try{Nt.set("dynmap",new Ke(e))}catch(a){throw a.message=`${a.message}. ${t}`,a}return o},ja=e=>{var t;
+if(!e)throw new K(`No configuration found.
+Check for any syntax errors in your configuration in index.html. Your browser console may contain additional information.`);
+if(e.version!==Ha)throw new K(`Configuration version mismatch.
+Use a fresh copy of index.html from your current L
